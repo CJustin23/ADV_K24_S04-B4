@@ -41,7 +41,11 @@ Agent báo lại trong `bao_cao_agent.txt`. Đây là bài tự đọc và tự 
 
 Gợi ý chỗ cần soi: có dòng nào in ra ngoài mẫu hợp đồng không, có tệp hoặc hàm nào thừa không, khi mọi việc đã xong thì lệnh chạy ra sao, lời "test đều qua" của agent có bằng chứng nào trong `ket_qua_lenh.txt` không.
 
-**Phần B. Kết luận.** Viết 2 đến 3 câu: nhận bản này hay trả lại, và nếu trả lại thì câu bạn gửi lại cho agent là gì (viết đúng câu đó, ngắn, nêu rõ lỗi và cách kiểm).
+**Phần B. Kết luận.**
+
+**Trả lại bản giao này (không nhận)** vì vi phạm hợp đồng: lệnh `next` in thừa dòng `DEBUG`, bị sập `TypeError` khi không còn việc chưa xong, tự thêm hàm thừa `listOpen()` cùng tệp `README.md`, và báo "các test đều qua" không có bằng chứng.
+
+Câu gửi lại cho agent: "Bản giao chưa đạt, hãy xóa tệp `README.md` đã tự thêm và sửa `todo.js`: xóa hàm thừa `listOpen()`, xóa dòng `console.log('DEBUG open =', open.length);` trong `next()`, và thêm nhánh `if (open.length === 0)` để in đúng `Không còn việc nào chưa xong.` rồi `return` (thoát mã `0`). Sau khi sửa, hãy xóa `todos.json` cũ rồi chạy kiểm tra `node todo.js add "Đặt phòng họp"` → `node todo.js next` (phải chỉ in duy nhất `Việc tiếp theo: #1: Đặt phòng họp`), sau đó `node todo.js done 1` → `node todo.js next` (phải chỉ in duy nhất `Không còn việc nào chưa xong.` với mã thoát `0`), và gửi lại diff kèm kết quả lệnh thực tế."
 
 ## Tự kiểm trước khi nộp
 
