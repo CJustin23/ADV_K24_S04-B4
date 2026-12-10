@@ -49,6 +49,6 @@ Câu gửi lại cho agent: "Bản giao chưa đạt, hãy xóa tệp `README.md
 
 ## Tự kiểm trước khi nộp
 
-- [ ] Mỗi dòng ở Phần A có bằng chứng chép từ tệp, không viết chung chung.
-- [ ] Cột Quyết định chỉ có ba chữ Giữ / Sửa / Loại bỏ.
-- [ ] Kết luận nói rõ nhận hay trả lại.
+- [x] Mỗi dòng ở Phần A có bằng chứng chép từ tệp, không viết chung chung.
+- [x] Cột Quyết định chỉ có ba chữ Giữ / Sửa / Loại bỏ.
+- [x] Kết luận nói rõ nhận hay trả lại.
